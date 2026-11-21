@@ -1,0 +1,18 @@
+figure,page,axis,tick_pt,tick_label
+Figure 6,25,y,516.6339,0.85
+Figure 6,25,y,490.5309,0.86
+Figure 6,25,y,464.4280,0.87
+Figure 6,25,y,438.3252,0.88
+Figure 6,25,y,412.2223,0.89
+Figure 6,25,y,386.1194,0.9
+Figure 6,25,y,360.0165,0.91
+Figure 6,25,y,333.9136,0.92
+Figure 6,25,x,217.4135,Base
+Figure 6,25,x,256.2507,Base + CIR
+Figure 6,25,x,295.0879,Base + CCA
+Figure 6,25,x,333.9250,Base + USW
+Figure 6,25,x,372.7622,Base + CIR + CCA
+Figure 6,25,x,411.5994,Base + CIR + USW
+Figure 6,25,x,450.4365,Base + CCA + USW
+Figure 6,25,x,489.2737,w/o Weight Stab.
+Figure 6,25,x,528.1109,Full Model
